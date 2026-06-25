@@ -1,0 +1,31 @@
+{
+  "name": "Dry-Run Mock project Name",
+  "version": "1.0",
+  "description": "对需求的一句话总结",
+  "settings": {
+    "maxRetries": 2,
+    "retryDelayMs": 3000,
+    "timeoutPerStepMs": 60000
+  },
+  "phases": [
+    {
+      "id": "dry-run-1782317870494",
+      "name": "Dry-Run Mock name",
+      "steps": [
+        {
+          "id": "dry-run-1782317870494",
+          "agent": "dry-run-1782317870494",
+          "dependsOn": [
+            "Mock dependsOn_item (dry-run placeholder)"
+          ],
+          "input": {
+            "userRequest": "${input.userRequest}",
+            "_note": "Auto-generated minimal input for dry-run-1782317870494. Consider adding explicit templates to AGENT_INPUT_TEMPLATES."
+          }
+        }
+      ],
+      "gateAgent": "adversarial-reviewer",
+      "maxGateRetries": 3
+    }
+  ]
+}

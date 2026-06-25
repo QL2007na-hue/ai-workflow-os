@@ -1,0 +1,152 @@
+<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="hairGrad" cx="50%" cy="30%">
+      <stop offset="0%" stop-color="#B8A0FF"/>
+      <stop offset="60%" stop-color="#8B7CFF"/>
+      <stop offset="100%" stop-color="#6B5FDE"/>
+    </radialGradient>
+    <radialGradient id="skinGrad" cx="50%" cy="50%">
+      <stop offset="0%" stop-color="#FFF0E8"/>
+      <stop offset="100%" stop-color="#F5D5C8"/>
+    </radialGradient>
+    <linearGradient id="suitGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFF"/>
+      <stop offset="50%" stop-color="#EDE8FF"/>
+      <stop offset="100%" stop-color="#E0D8FF"/>
+    </linearGradient>
+    <linearGradient id="visorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6FD8FF"/>
+      <stop offset="100%" stop-color="#8B7CFF"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background aura -->
+  <circle cx="100" cy="100" r="95" fill="rgba(139,124,255,0.04)"/>
+  <circle cx="100" cy="100" r="80" fill="none" stroke="rgba(139,124,255,0.06)" stroke-width="1">
+    <animate attributeName="r" values="78;84;78" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0.15;0.5" dur="4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Hair back layer -->
+  <ellipse cx="100" cy="52" rx="68" ry="52" fill="url(#hairGrad)"/>
+  <path d="M32 68c0 0 8-48 40-56l8 64c-16 0-48-8-48-8z" fill="url(#hairGrad)"/>
+  <path d="M168 68c0 0-8-48-40-56l-8 64c16 0 48-8 48-8z" fill="url(#hairGrad)"/>
+
+  <!-- Neck -->
+  <rect x="80" y="132" width="40" height="24" rx="8" fill="url(#skinGrad)"/>
+
+  <!-- Face -->
+  <ellipse cx="100" cy="68" rx="44" ry="44" fill="url(#skinGrad)"/>
+
+  <!-- Eyes -->
+  <ellipse cx="80" cy="64" rx="10" ry="12" fill="#1A1530"/>
+  <ellipse cx="120" cy="64" rx="10" ry="12" fill="#1A1530"/>
+  <!-- Eye highlights -->
+  <circle cx="84" cy="60" r="4" fill="white" opacity="0.9"/>
+  <circle cx="124" cy="60" r="4" fill="white" opacity="0.9"/>
+  <circle cx="78" cy="66" r="1.5" fill="white" opacity="0.5"/>
+  <circle cx="118" cy="66" r="1.5" fill="white" opacity="0.5"/>
+  <!-- Eyelashes -->
+  <path d="M68 60c6-4 16-5 22 0" stroke="#6B5FDE" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M132 60c-6-4-16-5-22 0" stroke="#6B5FDE" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Eyebrows -->
+  <path d="M68 52c6-3 18-3 24 0" stroke="#6B5FDE" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M132 52c-6-3-18-3-24 0" stroke="#6B5FDE" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <!-- Mouth (gentle smile) -->
+  <path d="M88 88c6 6 18 6 24 0" stroke="#D09080" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+  <!-- Blush -->
+  <ellipse cx="68" cy="80" rx="12" ry="6" fill="rgba(255,159,216,0.25)"/>
+  <ellipse cx="132" cy="80" rx="12" ry="6" fill="rgba(255,159,216,0.25)"/>
+
+  <!-- Hair bangs -->
+  <path d="M56 68c0-12 8-28 16-36 4-4 12-6 28-6s24 2 28 6c8 8 16 24 16 36" fill="url(#hairGrad)"/>
+  <path d="M56 68c12-8 32-12 44-12s32 4 44 12" fill="url(#hairGrad)" opacity="0.6"/>
+
+  <!-- Hair strand details -->
+  <path d="M60 56c8-4 18-6 20 8" stroke="#A090E8" stroke-width="1" fill="none" opacity="0.4"/>
+  <path d="M140 56c-8-4-18-6-20 8" stroke="#A090E8" stroke-width="1" fill="none" opacity="0.4"/>
+
+  <!-- Tech Visor / Headset -->
+  <path d="M48 60c0-4 12-8 24-8h56c12 0 24 4 24 8" stroke="url(#visorGrad)" stroke-width="3" fill="none" opacity="0.9" filter="url(#glow)"/>
+  <circle cx="48" cy="60" r="5" fill="#6FD8FF" filter="url(#glow)">
+    <animate attributeName="opacity" values="0.8;0.4;0.8" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="152" cy="60" r="5" fill="#6FD8FF" filter="url(#glow)">
+    <animate attributeName="opacity" values="0.8;0.4;0.8" dur="3s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Tech glitch line on visor -->
+  <line x1="76" y1="58" x2="90" y2="58" stroke="#6FD8FF" stroke-width="1" opacity="0.6">
+    <animate attributeName="opacity" values="0.6;0;0.6" dur="2s" repeatCount="indefinite"/>
+  </line>
+  <line x1="110" y1="58" x2="124" y2="58" stroke="#6FD8FF" stroke-width="1" opacity="0.6">
+    <animate attributeName="opacity" values="0;0.6;0" dur="2.5s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Hair ornament / tech clip -->
+  <circle cx="56" cy="48" r="4" fill="#FF9FD8" opacity="0.8">
+    <animate attributeName="r" values="3.5;5;3.5" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="144" cy="48" r="4" fill="#FF9FD8" opacity="0.8">
+    <animate attributeName="r" values="3.5;5;3.5" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Torso / Tech Suit -->
+  <path d="M72 156c0-16 8-32 28-32s28 16 28 32v28c0 8-6 16-28 16s-28-8-28-16v-28z" fill="url(#suitGrad)" stroke="rgba(139,124,255,0.15)" stroke-width="1.5"/>
+
+  <!-- Suit collar -->
+  <path d="M80 124l20 24 20-24" stroke="rgba(139,124,255,0.3)" stroke-width="2" fill="none"/>
+
+  <!-- Suit tech lines -->
+  <line x1="88" y1="148" x2="112" y2="148" stroke="#8B7CFF" stroke-width="0.8" opacity="0.3"/>
+  <line x1="90" y1="156" x2="110" y2="156" stroke="#8B7CFF" stroke-width="0.6" opacity="0.2"/>
+
+  <!-- Core emblem on suit -->
+  <circle cx="100" cy="168" r="8" fill="none" stroke="#6FD8FF" stroke-width="1.5" opacity="0.4">
+    <animate attributeName="r" values="7;10;7" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.3;0.6;0.3" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="100" cy="168" r="3" fill="#6FD8FF" opacity="0.5">
+    <animate attributeName="opacity" values="0.4;0.8;0.4" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Shoulder pads -->
+  <path d="M72 136c-6-4-10 2-8 10 1 4 4 6 8 6" fill="rgba(200,192,255,0.3)" stroke="rgba(139,124,255,0.2)" stroke-width="1"/>
+  <path d="M128 136c6-4 10 2 8 10-1 4-4 6-8 6" fill="rgba(200,192,255,0.3)" stroke="rgba(139,124,255,0.2)" stroke-width="1"/>
+
+  <!-- Floating tech particles around character -->
+  <circle cx="28" cy="40" r="2" fill="#FF9FD8" opacity="0.5">
+    <animate attributeName="cy" values="40;32;40" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0.15;0.5" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="172" cy="32" r="1.5" fill="#6FD8FF" opacity="0.4">
+    <animate attributeName="cy" values="32;24;32" dur="2.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.4;0.1;0.4" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="24" cy="88" r="1.5" fill="#7FFFD4" opacity="0.35">
+    <animate attributeName="cy" values="88;80;88" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="176" cy="80" r="1" fill="#FF9FD8" opacity="0.3">
+    <animate attributeName="cy" values="80;72;80" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="40" cy="120" r="1" fill="#8B7CFF" opacity="0.3">
+    <animate attributeName="cy" values="120;112;120" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="160" cy="116" r="1.2" fill="#6FD8FF" opacity="0.3">
+    <animate attributeName="cy" values="116;108;116" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle idle animation for entire character -->
+  <animateTransform attributeName="transform" type="translate" values="0,0;0,-3;0,0" dur="4s" repeatCount="indefinite"/>
+</svg>

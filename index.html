@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:;">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Workflow Runtime</title>
+
+<!-- Design System (tokens, reset, glassmorphism, animations) -->
+<link rel="stylesheet" href="renderer/css/design-system.css">
+
+<!-- Runtime Layout (5-area grid, components) -->
+<link rel="stylesheet" href="renderer/css/runtime.css">
+
+<!-- Preload Inter font (self-hosted would go here; system fallback used) -->
+<style>
+  /* Inter is loaded via system font stack as specified in design tokens.
+     For production, bundle Inter .woff2 in renderer/fonts/ and add @font-face rules here. */
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     AI Workflow Runtime — Command Center Layout
+     5-Area CSS Grid rendered by runtime.js
+     ============================================================ -->
+<div id="app-root">
+  <!-- Header -->
+  <header id="app-header" class="glass-card"></header>
+
+  <!-- Left Navigation -->
+  <nav id="app-nav" class="glass-card"></nav>
+
+  <!-- Main Workspace -->
+  <main id="app-main"></main>
+
+  <!-- AI Crew Panel (Right) -->
+  <aside id="app-crew" class="glass-card"></aside>
+
+  <!-- Runtime Monitor (Bottom) -->
+  <section id="app-monitor"></section>
+</div>
+
+<!-- JSON Viewer (preserved from original) -->
+<script src="renderer/json-viewer.js"></script>
+
+<!-- Shared SVG Icon Library -->
+<script src="renderer/js/icons.js"></script>
+
+<!-- Runtime Logic -->
+<script src="renderer/js/runtime.js"></script>
+
+</body>
+</html>

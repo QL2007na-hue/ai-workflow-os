@@ -1,0 +1,33 @@
+{
+  "name": "Quick Task — Code & Review",
+  "version": "1.0",
+  "description": "Minimal 3-agent pipeline: design → code → review",
+  "settings": {
+    "maxRetries": 2,
+    "retryDelayMs": 3000,
+    "timeoutPerStepMs": 60000
+  },
+  "phases": [
+    {
+      "id": "phase1-design",
+      "name": "设计",
+      "steps": [
+        { "id": "architect", "agent": "system-architect" }
+      ]
+    },
+    {
+      "id": "phase2-code",
+      "name": "编码",
+      "steps": [
+        { "id": "coder", "agent": "backend-engineer", "dependsOn": ["architect"] }
+      ]
+    },
+    {
+      "id": "phase3-review",
+      "name": "审查",
+      "steps": [
+        { "id": "reviewer", "agent": "code-review-engineer", "dependsOn": ["coder"] }
+      ]
+    }
+  ]
+}

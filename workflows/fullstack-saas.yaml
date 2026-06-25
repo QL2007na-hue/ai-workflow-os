@@ -1,0 +1,20 @@
+# Full-Stack SaaS — Shipped with AI Workflow OS
+# Uses 22 roles across 6 phases.
+# See: C:\Users\Q\orchestration-runtime\workflows\fullstack-saas.yaml for full version.
+name: "Full-Stack SaaS (Shipped)"
+version: "1.0"
+phases:
+  - id: phase1-design
+    name: "需求与设计"
+    steps:
+      - id: commander
+        agent: commander
+        dependsOn: []
+        input:
+          userRequest: "${input.userRequest}"
+      - id: requirements
+        agent: requirements-analyst
+        dependsOn: [commander]
+        input:
+          projectBrief: "${steps.commander.outputs.summary}"
+          userRequest: "${input.userRequest}"
